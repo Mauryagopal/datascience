@@ -1288,7 +1288,12 @@ Gilbert Strang - [Matrix Methods in Data Analysis, Signal Processing, and Machin
 [Awesome Visual Transformer](https://github.com/dk-liang/Awesome-Visual-Transformer)  
 
 #### Lectures
-[NYU Deep Learning SP21](https://www.youtube.com/playlist?list=PLLHTzKZzVU9e6xUfG10TkTWApKSZCzuBI) - YouTube Playlist.   
+[NYU Deep Learning SP21](https://www.youtube.com/playlist?list=PLLHTzKZzVU9e6xUfG10TkTWApKSZCzuBI) - YouTube Playlist.
+
+- Stanford CS229 Machine Learning – YouTube Playlist: https://www.youtube.com/playlist?list=PLoROMvodv4rMz-WMWvW5uD1pSV9t5uKZx
+- MIT 6.S191 Introduction to Deep Learning – YouTube Playlist: https://www.youtube.com/playlist?list=PLtBw6njQRU-rwp5__7C0oIVt31x1-z3Zv
+
+
 
 #### Things I google a lot
 [Color Codes](https://github.com/d3/d3-3.x-api-reference/blob/master/Ordinal-Scales.md#categorical-colors)  
